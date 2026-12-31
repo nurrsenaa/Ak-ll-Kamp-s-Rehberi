@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kampüs Rehberi</title>
+  <meta name="description" content="Kapalı yolları hesaba katarak kampüste en kısa rotayı gösteren rehber.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+  <header>
+    <h1>Kampüs Rehberi</h1>
+    <p>Gideceğiniz yeri seçin ya da sorun. Kapalı yollar rotaya girmez.</p>
+  </header>
+
+  <main>
+    <section class="harita-bolumu" aria-label="Kampüs haritası">
+      <div class="ayarlar">
+        <label>Başlangıç <select id="baslangic"></select></label>
+        <label>Hedef <select id="hedef"></select></label>
+        <button type="button" id="hepsini-ac">Tüm yolları aç</button>
+      </div>
+      <svg id="harita" viewBox="0 0 600 440" role="group" aria-label="Harita"></svg>
+      <p class="ipucu">Hedef seçmek için bir noktaya, yolu kapatıp açmak için bir çizgiye dokunun.</p>
+      <div id="sonuc" aria-live="polite"></div>
+    </section>
+
+    <section class="asistan" aria-labelledby="asistan-baslik">
+      <h2 id="asistan-baslik">Rehbere sorun</h2>
+      <div id="sohbet" aria-live="polite">
+        <p class="mesaj rehber">Merhaba, nereye gitmek istiyorsunuz?</p>
+      </div>
+      <div class="hazir-sorular" aria-label="Örnek sorular">
+        <button type="button" data-soru="Girişten Kütüphane'ye gitmek istiyorum, D-K kapalı.">Kütüphane, D-K kapalı</button>
+        <button type="button" data-soru="Girişten Laboratuvar'a gitmek istiyorum, A-L kapalı.">Laboratuvar, A-L kapalı</button>
+        <button type="button" data-soru="Bir yere gitmem gerekiyor ama nereye gideceğimi tam bilmiyorum.">Nereye gideceğimi bilmiyorum</button>
+        <button type="button" data-soru="Kantine girişten kestirme bir yol tarif et.">Kantine kestirme yol</button>
+      </div>
+      <form id="soru-formu">
+        <label class="gizli" for="soru">Sorunuz</label>
+        <input id="soru" autocomplete="off" placeholder="Örn. Danışmadan laboratuvara nasıl giderim?">
+        <button type="submit">Sor</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/rehber.js"></script>
+  <script src="js/uygulama.js"></script>
+</body>
+</html>
