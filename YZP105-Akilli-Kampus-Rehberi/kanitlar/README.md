@@ -3,7 +3,11 @@
 Prompt deneylerinin ekran görüntüleri bu klasördedir.
 
 | Dosya adı | İçerik |
-|---|---|
-| `deney1.png` | Basit promptun yanıtı |
-| `deney2.png` | Yapılandırılmış promptun yanıtı |
-| `deney3.png` | Geliştirilmiş üçüncü promptun yanıtı |
+
+Deney 1 <img width="881" height="745" alt="image" src="https://github.com/user-attachments/assets/68b55e14-6479-4af2-910a-cda353c9f802" />
+Deney 2 <img width="1301" height="956" alt="image" src="https://github.com/user-attachments/assets/4c7907f5-fda0-4add-a15d-cb57b62977d7" />
+
+Kullandıklarım :Gemini CLAUDE
+
+Promtu geminiden aldım 
+Claude de istenilenleri oluşturdum.
