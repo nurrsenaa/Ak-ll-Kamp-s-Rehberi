@@ -13,7 +13,7 @@ Bu çalışmada, üniversite kampüsünde ziyaretçilere yol gösteren, yön tab
 
 | | |
 |---|---|
-| Ad Soyad | [DOLDUR] |
+| Ad Soyad | Nursena BALDIR |
 | Öğrenci grubu | **Tek** (öğrenci numarasının son rakamı tek) |
 | Hedef | Laboratuvar (L) |
 | Kapalı bağlantı | A - L |
