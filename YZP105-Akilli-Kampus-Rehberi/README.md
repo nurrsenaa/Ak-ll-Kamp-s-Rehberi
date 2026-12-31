@@ -14,7 +14,7 @@ Bu çalışmada, üniversite kampüsünde ziyaretçilere yol gösteren, yön tab
 | | |
 |---|---|
 | Ad Soyad | Nursena BALDIR |
-| Öğrenci grubu | **Tek** (öğrenci numarasının son rakamı tek) |
+| Öğrenci grubu | **Tek** (26019909011) |
 | Hedef | Laboratuvar (L) |
 | Kapalı bağlantı | A - L |
 
@@ -22,7 +22,7 @@ Bu çalışmada, üniversite kampüsünde ziyaretçilere yol gösteren, yön tab
 
 | Nerede | Araç |
 |---|---|
-| Prompt deneyleri (Görev 3) | [DOLDUR: örneğin ChatGPT, Gemini veya Claude] |
+| Prompt deneyleri  | : örneğin ChatGPT, Gemini veya Claude |
 | Metinlerin ve ek uygulamanın hazırlanması | Claude |
 
 ## Kampüs haritası
