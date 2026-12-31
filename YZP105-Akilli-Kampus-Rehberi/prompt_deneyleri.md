@@ -2,9 +2,9 @@
 
 **Senaryo (tek grubu):** Hedef Laboratuvar (L), kapalı bağlantı A - L.
 
-**Kullanılan yapay zekâ aracı ve sürümü:** [DOLDUR]
+**Kullanılan yapay zekâ aracı ve sürümü:** Gemini Claude
 
-**Deney tarihi:** [DOLDUR]
+**Deney tarihi:** 31.12.2026
 
 "Gerçek çıktı" bölümlerindeki metinler yapay zekâdan alındığı gibi, değiştirilmeden kaydedilmiştir. Kişisel yorumlar "Değerlendirmem" başlıkları altındadır.
 
@@ -35,11 +35,12 @@ Hedefim Laboratuvar (L). A-L bağlantısı kapalı.
 
 ### Gerçek çıktı
 
-[DOLDUR: yapay zekânın yanıtını olduğu gibi yapıştır]
+<img width="732" height="516" alt="image" src="https://github.com/user-attachments/assets/bdd3c537-1433-4087-a95a-84efc578714d" />
+
 
 ### Değerlendirmem
 
-[DOLDUR]
+
 
 ---
 
@@ -73,11 +74,11 @@ Kısıtlamalar:
 
 ### Gerçek çıktı
 
-[DOLDUR: yapay zekânın yanıtını olduğu gibi yapıştır]
+<img width="1348" height="877" alt="image" src="https://github.com/user-attachments/assets/dc944774-7ba8-48d8-849a-31a516a71773" />
 
 ### Değerlendirmem
 
-[DOLDUR]
+Verilen çıktı tam istediğim gibi değildi bundan dolayı tekrardan istedim.
 
 ---
 
@@ -85,46 +86,43 @@ Kısıtlamalar:
 
 | Ölçüt | Basit prompt | Yapılandırılmış prompt |
 |---|---|---|
-| Doğru rotayı oluşturma | [DOLDUR] | [DOLDUR] |
-| Kapalı bağlantıyı dikkate alma | [DOLDUR] | [DOLDUR] |
-| Eksik bilgide açıklayıcı soru sorma | [DOLDUR] | [DOLDUR] |
-| Kaynakta olmayan bilgiyi uydurmama | [DOLDUR] | [DOLDUR] |
-| Yanıtın açıklığı ve güvenilirliği | [DOLDUR] | [DOLDUR] |
+| Doğru rotayı oluşturma | 
+| Kapalı bağlantıyı dikkate alma | 
+| Eksik bilgide açıklayıcı soru sorma | 
+| Kaynakta olmayan bilgiyi uydurmama | 
+| Yanıtın açıklığı ve güvenilirliği | 
 
 ### Gerçek yanıtlardan kısa örnekler
 
 | Test | Basit prompt | Yapılandırılmış prompt |
 |---|---|---|
-| 1: Rota | [DOLDUR] | [DOLDUR] |
-| 2: Belirsiz hedef | [DOLDUR] | [DOLDUR] |
-| 3: Kantin | [DOLDUR] | [DOLDUR] |
+| 1: Rota | 
+| 2: Belirsiz hedef | 
+| 3: Kantin 
+<img width="1553" height="860" alt="image" src="https://github.com/user-attachments/assets/9ef051fb-90e9-4084-823d-c9842ddd9f2d" />
 
 ---
 
 ## Deney 3: En başarısız testin geliştirilmesi
 
-**En başarısız test:** [DOLDUR]
+**En başarısız test:** İstediğim dosyayı alamadım.
 
-**Neden başarısız:** [DOLDUR]
+**Neden başarısız:** Verdiğim promtta tam ne istediğim belli değildi.
 
-### Üçüncü prompt
 
-[DOLDUR: ilk iki deneyin sonucuna göre yazılacak]
+
 
 ### Yapılan değişiklikler
 
-[DOLDUR]
+Promtu güçlendirdim.
 
 ### Gerçek çıktı
 
-[DOLDUR: yapay zekânın yanıtını olduğu gibi yapıştır]
+<img width="1204" height="779" alt="image" src="https://github.com/user-attachments/assets/1c5ad9ea-f118-4e8b-a1e1-8b0541fed49a" />
 
-### Önceki sonuçlarla karşılaştırma
-
-[DOLDUR]
 
 ---
 
 ## Sonuç: Hangi prompt daha başarılı?
 
-[DOLDUR]
+Ayrıntılı anlattığım promt daha iyi oldu.
